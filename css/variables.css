@@ -1,0 +1,50 @@
+:root {
+  /* Тёмно-синяя бизнес-палитра */
+  --navy-deep: #061018;
+  --navy-base: #0b1a2e;
+  --navy-mid: #122a4a;
+  --navy-card: #163560;
+  --navy-elevated: #1c4275;
+  --navy-border: rgba(255, 255, 255, 0.12);
+  --navy-border-strong: rgba(255, 255, 255, 0.22);
+
+  /* Кристально-белый текст */
+  --crystal: #f7fbff;
+  --crystal-dim: rgba(247, 251, 255, 0.88);
+  --crystal-muted: rgba(247, 251, 255, 0.62);
+  --crystal-faint: rgba(247, 251, 255, 0.45);
+
+  --text-shadow-crystal: 0 0 1px rgba(255, 255, 255, 0.35),
+    0 1px 2px rgba(0, 0, 0, 0.4);
+
+  /* Акценты: платина и золото */
+  --accent: #c9a227;
+  --accent-hover: #e0b83d;
+  --accent-soft: #8eb4e8;
+  --accent-glow: rgba(201, 162, 39, 0.35);
+
+  --bg-page: var(--navy-base);
+  --bg-card: linear-gradient(145deg, rgba(22, 53, 96, 0.95), rgba(12, 35, 65, 0.98));
+  --bg-card-solid: #163560;
+  --bg-card-hover: #1e4a82;
+  --text-primary: var(--crystal);
+  --text-secondary: var(--crystal-dim);
+  --text-muted: var(--crystal-muted);
+  --border: var(--navy-border);
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.45);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --font: "Segoe UI", "Helvetica Neue", system-ui, -apple-system, sans-serif;
+  --line-height: 1.65;
+  --max-width: 960px;
+  --header-h: 68px;
+  --support-btn: linear-gradient(135deg, #c9a227, #a8841a);
+  --support-btn-hover: linear-gradient(135deg, #e0b83d, #c9a227);
+  --success: #4ade80;
+  --success-bg: rgba(74, 222, 128, 0.12);
+  --error-border: rgba(248, 113, 113, 0.6);
+  --error-bg: rgba(248, 113, 113, 0.1);
+  --panel-bg: rgba(11, 26, 46, 0.75);
+  --input-bg: rgba(6, 16, 24, 0.6);
+}

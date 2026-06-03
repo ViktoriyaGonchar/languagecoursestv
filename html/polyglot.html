@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Полиглот — TIM&amp;LILY</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body data-page="game">
+  <header class="site-header">
+    <a href="index.html" class="logo">TIM<span>&amp;</span>LILY</a>
+    <nav class="nav-main" aria-label="Основная навигация">
+      <a href="index.html" data-nav="home">Курсы</a>
+      <a href="library.html" data-nav="library">Библиотека</a>
+      <a href="polyglot.html" data-nav="game">Полиглот</a>
+      <a href="payment.html" data-nav="payment">Оплата</a>
+      <a href="contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+    <a href="payment.html" class="btn-support">Поддержать проект</a>
+  </header>
+
+  <main class="page-wrap game-area">
+    <h1>Полиглот — 15 обиходных фраз</h1>
+    <p class="lead">
+      Выберите правильный перевод на английский. За верный ответ — 🍀 Клевер. Кормите черепашку
+      клеверами — она ответит радостью.
+    </p>
+
+    <div class="game-header-bar">
+      <div class="clover-balance" aria-live="polite">
+        <span aria-hidden="true">🍀</span>
+        <span id="clover-count">0</span>
+        <span>Клеверов</span>
+      </div>
+      <button type="button" class="btn-info" id="btn-info" title="Как играть" aria-label="Инструкция">i</button>
+    </div>
+
+    <section class="card phrase-card">
+      <p class="phrase-ru" id="phrase-ru">Переведите на английский:</p>
+      <p class="phrase-prompt" id="phrase-prompt">…</p>
+      <div class="answer-buttons" id="answer-buttons"></div>
+      <p class="game-progress" id="game-progress"></p>
+    </section>
+  </main>
+
+  <div class="feedback-toast" id="feedback-toast" role="status"></div>
+
+  <aside class="turtle-zone" aria-label="Черепашка">
+    <div class="turtle-reaction" id="turtle-reaction" aria-live="polite"></div>
+    <div class="turtle-emoji" title="Черепашка">🐢</div>
+    <button type="button" class="btn-feed" id="btn-feed">Покормить (1 🍀)</button>
+  </aside>
+
+  <div class="modal-overlay" id="modal-tutorial" role="dialog" aria-labelledby="tutorial-title">
+    <div class="modal">
+      <button type="button" class="modal-close" aria-label="Закрыть">&times;</button>
+      <h2 id="tutorial-title">Как играть</h2>
+      <ol>
+        <li>Читайте фразу по-русски и нажимите верный вариант на английском.</li>
+        <li>За правильный ответ вы получаете один 🍀 Клевер (баланс сверху справа).</li>
+        <li>Кнопка «Покормить» тратит 1 клевер — черепашка ответит тремя радостными смайлами.</li>
+        <li>15 фраз проходят по кругу — тренируйте до автоматизма в удобном темпе.</li>
+        <li>Баланс сохраняется в браузере на этом устройстве.</li>
+      </ol>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="terms.html">Пользовательское соглашение</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+    <p><a href="index.html">Курсы</a> · <a href="payment.html">Поддержать проект</a></p>
+  </footer>
+
+  <script src="../js/polyglot.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

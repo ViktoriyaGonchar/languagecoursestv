@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты и о нас — TIM&amp;LILY</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body data-page="contacts">
+  <header class="site-header">
+    <a href="index.html" class="logo">TIM<span>&amp;</span>LILY</a>
+    <nav class="nav-main" aria-label="Основная навигация">
+      <a href="index.html" data-nav="home">Курсы</a>
+      <a href="library.html" data-nav="library">Библиотека</a>
+      <a href="polyglot.html" data-nav="game">Полиглот</a>
+      <a href="payment.html" data-nav="payment">Оплата</a>
+      <a href="contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+    <a href="payment.html" class="btn-support">Поддержать проект</a>
+  </header>
+
+  <main class="page-wrap">
+    <section class="about-block">
+      <h1>Контакты и о нас</h1>
+      <p class="lead">
+        <strong>Компания Программистов V&amp;V Project</strong><br>
+        Проект № 01062026 TIM&amp;LILY
+      </p>
+      <p>Все права защищены.</p>
+      <p class="placeholder-note">
+        Телефон, юридический адрес и реквизиты — будут добавлены (заглушка).
+      </p>
+      <p>Email для связи: <em>contact@timlily.placeholder</em></p>
+    </section>
+
+    <section class="card">
+      <h2>Обратная связь</h2>
+      <p>Форма работает через Formspree.</p>
+      <form
+        action="https://formspree.io/f/YOUR_FORM_ID"
+        method="POST"
+      >
+        <div class="form-group">
+          <label for="email-contact">Электронная почта</label>
+          <input
+            type="email"
+            id="email-contact"
+            name="email"
+            required
+            placeholder="name@company.ru"
+          >
+        </div>
+        <div class="form-group">
+          <label for="name-contact">Имя (необязательно)</label>
+          <input type="text" id="name-contact" name="name" placeholder="Как к вам обращаться">
+        </div>
+        <div class="form-group">
+          <label for="message-contact">Сообщение</label>
+          <textarea
+            id="message-contact"
+            name="message"
+            required
+            placeholder="Ваш вопрос или комментарий"
+          ></textarea>
+        </div>
+        <input type="hidden" name="_subject" value="TIM&LILY — контакты">
+        <button type="submit" class="btn-primary">Отправить</button>
+        <p class="form-note">
+          Отправляя форму, вы соглашаетесь с
+          <a href="privacy.html">Политикой конфиденциальности</a> и
+          <a href="terms.html">Пользовательским соглашением</a>.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="terms.html">Пользовательское соглашение</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+    <p>© Компания Программистов V&amp;V Project · Проект № 01062026 TIM&amp;LILY · Все права защищены.</p>
+  </footer>
+
+  <!-- Чат в стиле Telegram -->
+  <div class="tg-chat-widget collapsed" id="tg-chat">
+    <div class="tg-chat-header">
+      <div class="tg-avatar" aria-hidden="true">Р</div>
+      <div class="tg-chat-title">
+        <strong>Роман</strong>
+        <span>менеджер · в сети</span>
+      </div>
+      <button type="button" class="tg-toggle" aria-label="Свернуть или развернуть чат">▲</button>
+    </div>
+    <div class="tg-chat-body" id="tg-messages" aria-live="polite"></div>
+    <div class="tg-chat-input-wrap">
+      <input type="text" id="tg-input" placeholder="Сообщение…" maxlength="500" autocomplete="off">
+      <button type="button" id="tg-send">➤</button>
+    </div>
+  </div>
+
+  <script src="../js/chat.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

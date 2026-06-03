@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оплата — TIM&amp;LILY</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body data-page="payment">
+  <header class="site-header">
+    <a href="index.html" class="logo">TIM<span>&amp;</span>LILY</a>
+    <nav class="nav-main" aria-label="Основная навигация">
+      <a href="index.html" data-nav="home">Курсы</a>
+      <a href="library.html" data-nav="library">Библиотека</a>
+      <a href="polyglot.html" data-nav="game">Полиглот</a>
+      <a href="payment.html" data-nav="payment">Оплата</a>
+      <a href="contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+    <a href="payment.html" class="btn-support">Поддержать проект</a>
+  </header>
+
+  <main class="page-wrap">
+    <h1>Поддержать проект · Оплата</h1>
+    <p class="lead">
+      Оплата по QR-коду через мобильное банковское приложение. После перевода отправьте данные
+      чека через <a href="library.html">форму на странице библиотеки</a> или
+      <a href="contacts.html">контакты</a>.
+    </p>
+
+    <section class="card qr-block">
+      <h2>QR для оплаты</h2>
+      <!-- Замените src на реальное изображение QR -->
+      <div class="qr-placeholder" id="qr-image">
+        <img src="../assets/qr-placeholder.svg" alt="QR-код для оплаты (заглушка)" width="200" height="200"
+             onerror="this.style.display='none'; this.parentElement.insertAdjacentHTML('beforeend','<span>QR будет здесь</span>')">
+      </div>
+      <p class="placeholder-note">Сумма и реквизиты — заглушка. Укажите актуальные данные при публикации.</p>
+      <p><strong>Назначение платежа:</strong> TIM&amp;LILY · доступ к материалам (указать email)</p>
+    </section>
+
+    <section class="card pay-steps">
+      <h2>Как оплатить с телефона</h2>
+      <div class="pay-tabs" role="tablist">
+        <button type="button" class="pay-tab active" data-tab="android" role="tab">Android</button>
+        <button type="button" class="pay-tab" data-tab="iphone" role="tab">iPhone</button>
+      </div>
+
+      <div class="pay-panel active" id="panel-android" role="tabpanel">
+        <ol>
+          <li>Откройте приложение вашего банка (Сбер, Тинькофф, ВТБ и др.).</li>
+          <li>Выберите раздел «Оплата по QR» или «Сканировать QR» (название зависит от банка).</li>
+          <li>Наведите камеру на QR-код на этой странице.</li>
+          <li>Проверьте сумму и получателя, при необходимости укажите комментарий с вашим email.</li>
+          <li>Подтвердите платёж и сохраните чек (скриншот или PDF из приложения).</li>
+          <li>Отправьте дату, время и email через форму обратной связи на сайте.</li>
+        </ol>
+      </div>
+
+      <div class="pay-panel" id="panel-iphone" role="tabpanel">
+        <ol>
+          <li>Откройте приложение банка на iPhone.</li>
+          <li>Найдите пункт «QR», «СБП» или «Оплата по QR-коду» в меню или на главном экране.</li>
+          <li>Разрешите доступ к камере, если приложение запросит.</li>
+          <li>Отсканируйте QR с экрана компьютера или другого устройства.</li>
+          <li>Убедитесь в корректности реквизитов и завершите оплату Face ID / Touch ID.</li>
+          <li>В разделе «История» или «Чеки» сохраните квитанцию и передайте нам дату и время операции.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Тарифы (заглушка)</h2>
+      <ul>
+        <li>Один язык / полный доступ — уточняется</li>
+        <li>Пакет для руководителей — уточняется</li>
+        <li>Поддержка проекта — произвольная сумма</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="terms.html">Пользовательское соглашение</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+    <p>© Компания Программистов V&amp;V Project · Проект № 01062026 TIM&amp;LILY</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

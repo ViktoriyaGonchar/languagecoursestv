@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Библиотека — TIM&amp;LILY</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body data-page="library">
+  <header class="site-header">
+    <a href="index.html" class="logo">TIM<span>&amp;</span>LILY</a>
+    <nav class="nav-main" aria-label="Основная навигация">
+      <a href="index.html" data-nav="home">Курсы</a>
+      <a href="library.html" data-nav="library">Библиотека</a>
+      <a href="polyglot.html" data-nav="game">Полиглот</a>
+      <a href="payment.html" data-nav="payment">Оплата</a>
+      <a href="contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+    <a href="payment.html" class="btn-support">Поддержать проект</a>
+  </header>
+
+  <main class="page-wrap">
+    <h1 id="course-title">Библиотека материалов по курсам</h1>
+    <p class="lead">
+      Здесь размещаются книги и пособия по курсам. Доступен фрагмент для ознакомления;
+      полная версия открывается после оплаты на <a href="payment.html">странице оплаты</a>.
+    </p>
+
+    <section class="card">
+      <h2>Книги для скачивания</h2>
+      <p class="placeholder-note">
+        Нажмите «Скачать ознакомление» — файл загрузится сразу. Свои PDF положите в папку
+        <code>books/preview/</code> (см. <code>books/README.md</code>).
+      </p>
+      <ul class="book-list" id="book-list"></ul>
+      <p style="margin-top:1rem;">
+        <span class="tag-full">полная версия</span> — после оплаты
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>После оплаты</h2>
+      <div class="instruction-box">
+        <p><strong>Важно:</strong> после успешной оплаты пришлите через форму обратной связи ниже:</p>
+        <ul>
+          <li>дату и время операции согласно готовому чеку из банковского приложения;</li>
+          <li>ваш адрес электронной почты для ответа;</li>
+          <li>при необходимости — краткий комментарий (какой курс или язык вы оплатили).</li>
+        </ul>
+        <p>Это ускорит подтверждение доступа к полным материалам.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Обратная связь</h2>
+      <p>Только два поля: почта и сообщение. Сервис Formspree.</p>
+      <!-- Замените YOUR_FORM_ID на ваш идентификатор Formspree -->
+      <form
+        action="https://formspree.io/f/YOUR_FORM_ID"
+        method="POST"
+        class="feedback-form"
+      >
+        <div class="form-group">
+          <label for="email-lib">Ваш почтовый ящик</label>
+          <input
+            type="email"
+            id="email-lib"
+            name="email"
+            required
+            placeholder="name@company.ru"
+            autocomplete="email"
+          >
+        </div>
+        <div class="form-group">
+          <label for="message-lib">Сообщение</label>
+          <textarea
+            id="message-lib"
+            name="message"
+            required
+            placeholder="Дата и время оплаты по чеку, вопрос по курсу…"
+          ></textarea>
+        </div>
+        <input type="hidden" name="_subject" value="TIM&LILY — библиотека / оплата">
+        <button type="submit" class="btn-primary">Отправить</button>
+        <p class="form-note">
+          Отправляя форму, вы соглашаетесь с
+          <a href="privacy.html">Политикой конфиденциальности</a> и
+          <a href="terms.html">Пользовательским соглашением</a>.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="terms.html">Пользовательское соглашение</a>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+    <p><a href="index.html">На главную</a> · <a href="payment.html">Оплата</a></p>
+    <p>© Компания Программистов V&amp;V Project · Проект № 01062026 TIM&amp;LILY</p>
+  </footer>
+
+  <script src="../js/languages.js"></script>
+  <script src="../js/library.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
